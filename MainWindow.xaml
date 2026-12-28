@@ -1,0 +1,25 @@
+<Window x:Class="Lab42_MVVM.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Лабораторная работа 4.2 — MVVM" Height="300" Width="480"
+        WindowStartupLocation="CenterScreen">
+    <DockPanel>
+        <Menu DockPanel.Dock="Top">
+            <MenuItem Header="Сотрудники" Click="Employees_Click" />
+            <MenuItem Header="Должности" Click="Roles_Click" />
+        </Menu>
+        <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center" Margin="24">
+            <TextBlock Text="Учет сотрудников компании" FontSize="22" FontWeight="Bold"
+                       HorizontalAlignment="Center" Margin="0,0,0,10" />
+            <TextBlock Text="Версия 4.2: MVVM, привязка данных и команды CRUD."
+                       TextWrapping="Wrap" TextAlignment="Center" MaxWidth="360" />
+            <Button Content="Открыть сотрудников" Width="220" Height="34" Margin="0,18,0,6"
+                    Click="Employees_Click" />
+            <Button Content="Открыть должности" Width="220" Height="34"
+                    Click="Roles_Click" />
+            <TextBlock Text="Данные учебные и хранятся в памяти до закрытия приложения."
+                       FontSize="11" Foreground="Gray" TextWrapping="Wrap"
+                       TextAlignment="Center" MaxWidth="360" Margin="0,16,0,0" />
+        </StackPanel>
+    </DockPanel>
+</Window>
